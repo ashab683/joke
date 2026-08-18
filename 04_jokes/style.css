@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Inter, Arial, sans-serif;
+
+    background-color: hsl(176, 100%, 16%);
+    color: white;
+}
+
+
+
+
+header {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 28px 5%;
+
+    transform: translate(5px, 8px);
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+
+    transform: translate(5px, 3px);
+}
+
+
+
+main {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.joke-container {
+    width: min(800px, 90%);
+    min-height: 400px;
+
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    text-align: left;
+
+    background: #DCEDEA;
+    color: #102F2D;
+    border-radius: 24px;
+}
+
+#joke {
+    align-self: center;
+
+    max-width: 650px;
+
+    margin-top: 80px;
+
+    font-size: 30px;
+    line-height: 1.5;
+
+    text-align: center;
+
+    transition: opacity 0.2s ease;
+}
+
+
+
+#joke-btn {
+    border: none;
+
+    padding: 14px 26px;
+
+    border-radius: 12px;
+
+    background: #F4C95D;
+    color: #102F2D;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* Desktop hover only */
+@media (hover: hover) {
+
+    #joke-btn:hover {
+        background: #E8B83F;
+        transform: translateY(-2px);
+    }
+
+}
+
+
+/* Button click */
+#joke-btn:active {
+    transform: translateY(0);
+}
+
+
+
+#joke-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+
+
+footer {
+    text-align: center;
+
+    padding: 20px;
+
+    font-size: 14px;
+
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 6%;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .logo {
+        width: 42px;
+        height: 42px;
+    }
+
+
+    .joke-container {
+        width: 90%;
+        min-height: 420px;
+
+        padding: 30px 24px;
+
+        border-radius: 20px;
+    }
+
+
+    #joke {
+        max-width: 100%;
+
+        margin-top: 40px;
+
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+
+    #joke-btn {
+        padding: 13px 20px;
+
+        font-size: 15px;
+    }
+
+
+    footer {
+        padding: 16px;
+
+        font-size: 13px;
+    }
+}
+
+
+
+@media (max-width: 380px) {
+
+    .joke-container {
+        width: 92%;
+
+        padding: 24px 18px;
+
+        min-height: 380px;
+    }
+
+
+    #joke {
+        font-size: 20px;
+    }
+
+
+    #joke-btn {
+        width: 100%;
+    }
+}
